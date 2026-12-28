@@ -2,11 +2,11 @@
 
 <h1 align="center">superskills</h1>
 
-<p align="center">33 agent skills for building, testing and shipping real products.<br>UI, colour, motion, copy, deep testing, backend, MCP, scraping, search, docs and release checks.</p>
+<p align="center">34 agent skills for building, testing and shipping real products.<br>UI, colour, motion, copy, deep testing, backend, MCP, scraping, search, docs and release checks.</p>
 
 <p align="center">
   <a href="https://github.com/Abhisheklang/Superskills/actions/workflows/validate.yml"><img src="https://github.com/Abhisheklang/Superskills/actions/workflows/validate.yml/badge.svg" alt="validate"></a>
-  <img src="https://img.shields.io/badge/skills-33-black" alt="33 skills">
+  <img src="https://img.shields.io/badge/skills-34-black" alt="34 skills">
   <img src="https://img.shields.io/badge/licence-MIT-black" alt="MIT licence">
 </p>
 
@@ -37,7 +37,7 @@ Or read a skill as a checklist before shipping. Each skill is one folder with a 
 
 | Area | Skills |
 |---|---|
-| Design | beautiful-ui, colour-palettes, ui-reference-study, custom-pickers, information-architecture |
+| Design | beautiful-ui, colour-palettes, ui-reference-study, custom-pickers, information-architecture, logo-and-banner-design |
 | Motion | motion-and-animation, scroll-effects, micro-interactions |
 | Quality | deep-repo-test, deep-app-test, responsive-proof, accessibility-check, performance-budget, bug-proof-and-fix, debugging-by-logs, fresh-download-test |
 | Product states | forms-and-validation, empty-error-loading-states, charts-and-data-viz, unslop-copy |
@@ -80,6 +80,7 @@ Or read a skill as a checklist before shipping. Each skill is one folder with a 
 | [motion-and-animation](skills/motion-and-animation/SKILL.md) | Choose animation by purpose: feedback, continuity, hierarchy or delight, with duration, easing, performance and reduced-motion rules. |
 | [scroll-effects](skills/scroll-effects/SKILL.md) | Scroll reveal, parallax, sticky headers, progress and number counters, used where they earn it and never on body copy. |
 | [micro-interactions](skills/micro-interactions/SKILL.md) | Click, hover, toggle, tab, modal, toast and form micro-interactions with exact timing and keyboard equivalents. |
+| [logo-and-banner-design](skills/logo-and-banner-design/SKILL.md) | Design original logos, banners and brand assets from studied principles, with monochrome marks that stay readable at 16px. |
 | [information-architecture](skills/information-architecture/SKILL.md) | Place navigation, account, settings, theme and language controls by frequency and risk, keeping front screens for the main job only. |
 | [fresh-download-test](skills/fresh-download-test/SKILL.md) | Download the public artefact fresh, use it like a real developer and report every error found. |
 
