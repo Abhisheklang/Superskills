@@ -5,8 +5,6 @@ description: Build custom dropdowns, date, time and suggestion pickers in the ap
 
 # Custom Pickers
 
-Build custom dropdowns, date, time and suggestion pickers in the app design system; never native popups.
-
 ## Workflow
 
 1. One picker style across the form: trigger, panel, options, focus ring.
@@ -19,8 +17,8 @@ Build custom dropdowns, date, time and suggestion pickers in the app design syst
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report custom pickers changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping custom pickers checks.

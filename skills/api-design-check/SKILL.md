@@ -5,8 +5,6 @@ description: Design APIs with clear resources, errors, pagination, versioning an
 
 # Api Design Check
 
-Design APIs with clear resources, errors, pagination, versioning and clear status codes.
-
 ## Workflow
 
 1. One resource model, consistent naming, no verb soup in paths.
@@ -17,8 +15,8 @@ Design APIs with clear resources, errors, pagination, versioning and clear statu
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report api design check changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping api design check checks.

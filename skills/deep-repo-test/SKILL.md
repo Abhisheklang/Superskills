@@ -5,8 +5,6 @@ description: Audit a repository line by line, prove issues with tests or logs, f
 
 # Deep Repo Test
 
-Audit a repository line by line, prove issues with tests or logs, fix at source and retest the whole scope.
-
 ## Workflow
 
 1. Map entry points, data flow, auth, storage and external calls first.
@@ -17,8 +15,8 @@ Audit a repository line by line, prove issues with tests or logs, fix at source 
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report deep repo test changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping deep repo test checks.

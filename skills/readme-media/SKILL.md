@@ -1,11 +1,9 @@
 ---
 name: readme-media
-description: Capture README screenshots and one recording from the real running app, inspected and current.
+description: Capture README screenshots and one recording from the running app, inspected and current.
 ---
 
 # Readme Media
-
-Capture README screenshots and one recording from the real running app, inspected and current.
 
 ## Workflow
 
@@ -15,12 +13,12 @@ Capture README screenshots and one recording from the real running app, inspecte
 4. Inspect every capture; never ship stale or error screens.
 5. Full evidence sets stay local, outside the pushed tree.
 
-6. For non-app repos, media means a real usage capture: terminal run, output file or rendered document, inspected the same way.
+6. For non-app repos, media means a usage capture: terminal run, output file or rendered document, inspected the same way.
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report readme media changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping readme media checks.

@@ -5,8 +5,6 @@ description: Build slide decks with one idea per slide, readable type, clear cha
 
 # Presentations
 
-Build slide decks with one idea per slide, readable type, clear charts and inspected renders.
-
 ## Workflow
 
 1. Outline first: claim, evidence, example, close.
@@ -19,8 +17,8 @@ Build slide decks with one idea per slide, readable type, clear charts and inspe
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report presentations changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping presentations checks.

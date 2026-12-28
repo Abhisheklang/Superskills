@@ -5,8 +5,6 @@ description: Build colour palettes with contrast ratios, light and dark pairs, a
 
 # Colour Palettes
 
-Build colour palettes with contrast ratios, light and dark pairs, accent systems and colour-blind safe checks.
-
 ## Workflow
 
 1. Start from brand or content colours, not random gradients.
@@ -19,8 +17,8 @@ Build colour palettes with contrast ratios, light and dark pairs, accent systems
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report colour palettes changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping colour palettes checks.

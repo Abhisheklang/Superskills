@@ -1,11 +1,9 @@
 ---
 name: ui-reference-study
-description: Study real products and design references, choose the strongest direction, then adapt it originally.
+description: Study products and design references, choose the strongest direction, then adapt it originally.
 ---
 
 # Ui Reference Study
-
-Study real products and design references, choose the strongest direction, then adapt it originally.
 
 ## Workflow
 
@@ -19,8 +17,8 @@ Study real products and design references, choose the strongest direction, then 
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report ui reference study changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping ui reference study checks.

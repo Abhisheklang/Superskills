@@ -1,11 +1,9 @@
 ---
 name: fresh-download-test
-description: Download the public artefact fresh, use it like a real developer and report every error found.
+description: Download the public artefact fresh, use it as a new user and report every error found.
 ---
 
 # Fresh Download Test
-
-Download the public artefact fresh, use it like a real developer and report every error found.
 
 ## Workflow
 
@@ -17,8 +15,8 @@ Download the public artefact fresh, use it like a real developer and report ever
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report fresh download test changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping fresh download test checks.

@@ -5,11 +5,9 @@ description: Extract clean content from web pages with politeness, robots respec
 
 # Web Scraping Extraction
 
-Extract clean content from web pages with politeness, robots respect and structured output.
-
 ## Workflow
 
-1. Fetch plain first; render JavaScript only when content is thin.
+1. Fetch HTML first; render JavaScript only when content is thin.
 2. Remove navigation, banners and boilerplate; keep title, links and main text.
 3. Respect robots, rate limits and site terms; identify the client.
 4. Return structured fields against a schema when asked.
@@ -18,8 +16,8 @@ Extract clean content from web pages with politeness, robots respect and structu
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report web scraping extraction changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping web scraping extraction checks.

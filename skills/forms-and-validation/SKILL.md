@@ -5,8 +5,6 @@ description: Design forms with clear validation, field states, inline help and s
 
 # Forms And Validation
 
-Design forms with clear validation, field states, inline help and submit behaviour that shows success only after the server confirms.
-
 ## Workflow
 
 1. Label every field; placeholder is never the label.
@@ -19,8 +17,8 @@ Design forms with clear validation, field states, inline help and submit behavio
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report forms and validation changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping forms and validation checks.

@@ -1,15 +1,13 @@
 ---
 name: beautiful-ui
-description: Design distinctive, usable interfaces with clear hierarchy, spacing, typography and states instead of templated AI layouts.
+description: Design interfaces with hierarchy, spacing, typography and states.
 ---
 
 # Beautiful Ui
 
-Design distinctive, usable interfaces with clear hierarchy, spacing, typography and states instead of templated AI layouts.
-
 ## Workflow
 
-1. Study real product references before designing; do not design from generic taste.
+1. Study product references before designing; do not design from taste alone.
 2. Set one visual idea, then hierarchy: primary action, content, secondary actions.
 3. Use a spacing scale, consistent radii, borders and shadows; align to a grid.
 4. Design hover, focus, active, disabled, loading, empty and error states.
@@ -21,8 +19,8 @@ Design distinctive, usable interfaces with clear hierarchy, spacing, typography 
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report beautiful ui changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping beautiful ui checks.

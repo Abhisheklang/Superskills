@@ -1,11 +1,9 @@
 ---
 name: mcp-builder
-description: Build MCP servers with well-designed tools, clear schemas, safe errors and local-first transport.
+description: Build MCP servers with tools, schemas, error handling and local transport.
 ---
 
 # Mcp Builder
-
-Build MCP servers with well-designed tools, clear schemas, safe errors and local-first transport.
 
 ## Workflow
 
@@ -13,12 +11,12 @@ Build MCP servers with well-designed tools, clear schemas, safe errors and local
 2. Validate arguments, cap sizes and return structured errors.
 3. Stdio for local tools; no open port without auth and reason.
 4. Never leak secrets, paths or stack traces in tool results.
-5. Test with a real MCP client, not only unit calls.
+5. Test with a MCP client, not only unit calls.
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report mcp builder changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping mcp builder checks.

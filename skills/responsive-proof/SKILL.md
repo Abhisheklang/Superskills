@@ -5,8 +5,6 @@ description: Prove layouts are fluid at any size with inspected screenshots and 
 
 # Responsive Proof
 
-Prove layouts are fluid at any size with inspected screenshots and zero overflow.
-
 ## Workflow
 
 1. Test phone, tablet, desktop and intermediate widths, plus a narrow 320px case.
@@ -17,8 +15,8 @@ Prove layouts are fluid at any size with inspected screenshots and zero overflow
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report responsive proof changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping responsive proof checks.

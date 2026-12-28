@@ -5,12 +5,10 @@ description: Design empty, error and loading states that tell the truth and give
 
 # Empty Error Loading States
 
-Design empty, error and loading states that tell the truth and give the next action.
-
 ## Workflow
 
 1. Empty state: what is missing, why, and the one action to fill it.
-2. Error state: plain cause, retry action, and what data is safe.
+2. Error state: cause, retry action, and what data is safe.
 3. Loading: skeleton matching layout, no layout shift, timeout message.
 4. Never show fake data, dummy rows or coming-soon placeholders.
 5. Test slow network, empty account and server failure paths.
@@ -19,8 +17,8 @@ Design empty, error and loading states that tell the truth and give the next act
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report empty error loading states changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping empty error loading states checks.

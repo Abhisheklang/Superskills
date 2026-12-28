@@ -5,8 +5,6 @@ description: Design login, sessions, tokens, password reset and permissions with
 
 # Auth And Sessions
 
-Design login, sessions, tokens, password reset and permissions without account-takeover holes.
-
 ## Workflow
 
 1. Hash passwords with a modern KDF; never store or log plaintext.
@@ -18,8 +16,8 @@ Design login, sessions, tokens, password reset and permissions without account-t
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report auth and sessions changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping auth and sessions checks.

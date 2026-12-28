@@ -5,8 +5,6 @@ description: Check keyboard, focus, labels, contrast, motion and screen-reader b
 
 # Accessibility Check
 
-Check keyboard, focus, labels, contrast, motion and screen-reader behaviour before shipping UI.
-
 ## Workflow
 
 1. Tab through every control; focus must be visible and logical.
@@ -19,8 +17,8 @@ Check keyboard, focus, labels, contrast, motion and screen-reader behaviour befo
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report accessibility check changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping accessibility check checks.

@@ -1,11 +1,9 @@
 ---
 name: database-migrations
-description: Plan database migrations that are reversible, tested on real data shape and safe under load.
+description: Plan database migrations that are reversible, checked against production-shaped data.
 ---
 
 # Database Migrations
-
-Plan database migrations that are reversible, tested on real data shape and safe under load.
 
 ## Workflow
 
@@ -17,8 +15,8 @@ Plan database migrations that are reversible, tested on real data shape and safe
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report database migrations changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping database migrations checks.

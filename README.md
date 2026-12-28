@@ -2,7 +2,7 @@
 
 <h1 align="center">superskills</h1>
 
-<p align="center">34 agent skills for building, testing and shipping real products.<br>UI, colour, motion, copy, deep testing, backend, MCP, scraping, search, docs and release checks.</p>
+<p align="center">34 agent skills for building, testing and shipping products.<br>UI, colour, motion, copy, deep testing, backend, MCP, scraping, search, docs and release checks.</p>
 
 <p align="center">
   <a href="https://github.com/Abhisheklang/Superskills/actions/workflows/validate.yml"><img src="https://github.com/Abhisheklang/Superskills/actions/workflows/validate.yml/badge.svg" alt="validate"></a>
@@ -21,31 +21,18 @@ cp -r Superskills/skills/deep-app-test ~/.your-agent/skills/
 
 Works with AI tools that read skill folders or instructions, including Claude, Claude Code, Codex, ChatGPT, DeepSeek, Cursor, Devin, Copilot and other agent tools.
 
-Or read a skill as a checklist before shipping. Each skill is one folder with a `SKILL.md`: name, description, workflow, output rules and things to avoid.
-
-## Categories
-
-| Area | Skills |
-|---|---|
-| Design | beautiful-ui, colour-palettes, ui-reference-study, custom-pickers, information-architecture, logo-and-banner-design |
-| Motion | motion-and-animation, scroll-effects, micro-interactions |
-| Quality | deep-repo-test, deep-app-test, responsive-proof, accessibility-check, performance-budget, bug-proof-and-fix, debugging-by-logs, fresh-download-test |
-| Product states | forms-and-validation, empty-error-loading-states, charts-and-data-viz, unslop-copy |
-| Backend | security-audit, auth-and-sessions, api-design-check, database-migrations, realtime-websockets |
-| AI tools | mcp-builder, web-scraping-extraction, file-parsing-to-markdown, search-and-indexing |
-| Ship | docs-and-pdf, presentations, readme-media, release-ship-checks |
 
 ## Skills
 
 | Skill | What it does |
 |---|---|
-| [beautiful-ui](skills/beautiful-ui/SKILL.md) | Design distinctive, usable interfaces with clear hierarchy, spacing, typography and states instead of templated AI layouts. |
+| [beautiful-ui](skills/beautiful-ui/SKILL.md) | Design interfaces with hierarchy, spacing, typography and states. |
 | [colour-palettes](skills/colour-palettes/SKILL.md) | Build colour palettes with contrast ratios, light and dark pairs, accent systems and colour-blind safe checks. |
-| [unslop-copy](skills/unslop-copy/SKILL.md) | Rewrite copy into plain text with exact claims. |
+| [unslop-copy](skills/unslop-copy/SKILL.md) | Rewrite copy by removing filler and keeping exact claims, numbers and limits. |
 | [deep-repo-test](skills/deep-repo-test/SKILL.md) | Audit a repository line by line, prove issues with tests or logs, fix at source and retest the whole scope. |
 | [deep-app-test](skills/deep-app-test/SKILL.md) | Test a running application deeply: every option, flow, transition, log, screenshot size and error screen. |
 | [responsive-proof](skills/responsive-proof/SKILL.md) | Prove layouts are fluid at any size with inspected screenshots and zero overflow. |
-| [ui-reference-study](skills/ui-reference-study/SKILL.md) | Study real products and design references, choose the strongest direction, then adapt it originally. |
+| [ui-reference-study](skills/ui-reference-study/SKILL.md) | Study products and design references, choose the strongest direction, then adapt it originally. |
 | [custom-pickers](skills/custom-pickers/SKILL.md) | Build custom dropdowns, date, time and suggestion pickers in the app design system; never native popups. |
 | [forms-and-validation](skills/forms-and-validation/SKILL.md) | Design forms with clear validation, field states, inline help and submit behaviour that shows success only after the server confirms. |
 | [empty-error-loading-states](skills/empty-error-loading-states/SKILL.md) | Design empty, error and loading states that tell the truth and give the next action. |
@@ -57,22 +44,22 @@ Or read a skill as a checklist before shipping. Each skill is one folder with a 
 | [security-audit](skills/security-audit/SKILL.md) | Audit auth, input, storage, secrets and permissions; prove findings privately and fix at source. |
 | [auth-and-sessions](skills/auth-and-sessions/SKILL.md) | Design login, sessions, tokens, password reset and permissions without account-takeover holes. |
 | [api-design-check](skills/api-design-check/SKILL.md) | Design APIs with clear resources, errors, pagination, versioning and clear status codes. |
-| [database-migrations](skills/database-migrations/SKILL.md) | Plan database migrations that are reversible, tested on real data shape and safe under load. |
+| [database-migrations](skills/database-migrations/SKILL.md) | Plan database migrations that are reversible, checked against production-shaped data. |
 | [realtime-websockets](skills/realtime-websockets/SKILL.md) | Build realtime features with reconnect, ordering, backpressure and clear presence state. |
-| [mcp-builder](skills/mcp-builder/SKILL.md) | Build MCP servers with well-designed tools, clear schemas, safe errors and local-first transport. |
+| [mcp-builder](skills/mcp-builder/SKILL.md) | Build MCP servers with tools, schemas, error handling and local transport. |
 | [web-scraping-extraction](skills/web-scraping-extraction/SKILL.md) | Extract clean content from web pages with politeness, robots respect and structured output. |
 | [file-parsing-to-markdown](skills/file-parsing-to-markdown/SKILL.md) | Parse PDF, DOCX, XLSX, CSV, XML, JSON and HTML files into clean markdown with stated limits. |
 | [search-and-indexing](skills/search-and-indexing/SKILL.md) | Build search with crawling, inverted index, ranking, snippets and non-Latin text support. |
 | [docs-and-pdf](skills/docs-and-pdf/SKILL.md) | Create and edit documents and PDFs with correct structure, metadata, links and inspected pages. |
 | [presentations](skills/presentations/SKILL.md) | Build slide decks with one idea per slide, readable type, clear charts and inspected renders. |
-| [readme-media](skills/readme-media/SKILL.md) | Capture README screenshots and one recording from the real running app, inspected and current. |
+| [readme-media](skills/readme-media/SKILL.md) | Capture README screenshots and one recording from the running app, inspected and current. |
 | [release-ship-checks](skills/release-ship-checks/SKILL.md) | Ship releases with version, changelog, tests, CI, artefacts and rollback notes verified. |
 | [motion-and-animation](skills/motion-and-animation/SKILL.md) | Choose animation by purpose: feedback, continuity, hierarchy or delight, with duration, easing, performance and reduced-motion rules. |
 | [scroll-effects](skills/scroll-effects/SKILL.md) | Scroll reveal, parallax, sticky headers, progress and number counters, used where they earn it and never on body copy. |
 | [micro-interactions](skills/micro-interactions/SKILL.md) | Click, hover, toggle, tab, modal, toast and form micro-interactions with exact timing and keyboard equivalents. |
 | [logo-and-banner-design](skills/logo-and-banner-design/SKILL.md) | Design original logos, banners and brand assets from studied principles, with monochrome marks that stay readable at 16px. |
 | [information-architecture](skills/information-architecture/SKILL.md) | Place navigation, account, settings, theme and language controls by frequency and risk, keeping front screens for the main job only. |
-| [fresh-download-test](skills/fresh-download-test/SKILL.md) | Download the public artefact fresh, use it like a real developer and report every error found. |
+| [fresh-download-test](skills/fresh-download-test/SKILL.md) | Download the public artefact fresh, use it as a new user and report every error found. |
 
 ## Validate
 

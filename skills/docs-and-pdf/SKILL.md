@@ -5,11 +5,9 @@ description: Create and edit documents and PDFs with correct structure, metadata
 
 # Docs And Pdf
 
-Create and edit documents and PDFs with correct structure, metadata, links and inspected pages.
-
 ## Workflow
 
-1. Use real headings, lists and tables, never visual fakes.
+1. Use heading styles, lists and tables, never visual fakes.
 2. Check page renders visually; text extraction alone hides layout faults.
 3. Set metadata, clickable links and consistent page numbers.
 4. Keep an editable source beside every delivered PDF.
@@ -19,8 +17,8 @@ Create and edit documents and PDFs with correct structure, metadata, links and i
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report docs and pdf changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping docs and pdf checks.

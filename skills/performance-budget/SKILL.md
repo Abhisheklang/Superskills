@@ -5,8 +5,6 @@ description: Set and prove performance budgets for load, interaction, bundle siz
 
 # Performance Budget
 
-Set and prove performance budgets for load, interaction, bundle size and frame time.
-
 ## Workflow
 
 1. Measure before optimising: load, largest paint, interaction and scroll frames.
@@ -17,8 +15,8 @@ Set and prove performance budgets for load, interaction, bundle size and frame t
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report performance budget changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping performance budget checks.

@@ -14,8 +14,8 @@ A logo is a mark people recognise at 16px, not an illustration shrunk down.
 3. Monochrome first. Black on white and white on black must both work before any colour is added. One accent maximum, no gradient as identity.
 4. Geometric construction: circles, bars, cuts and negative space on a grid. Flat shapes, no glow, no neural-network dots, no generic rounded-square letter.
 5. Test at 16, 32, 120 and 512px on light and dark. Detail that disappears at 16px is removed, not shrunk.
-6. Wordmark separate from mark: plain lowercase or title case, readable at 14px, no services list, no slogan inside the logo.
-7. Banner: logo left or centred, product name, one plain line stating what it does, real screenshot or mark only. No stock glow, no fake dashboard, no badge wall.
+6. Wordmark separate from mark: lowercase or title case, readable at 14px, no services list, no slogan inside the logo.
+7. Banner: logo left or centred, product name, one line stating what it does, real screenshot or mark only. No stock glow, no fake dashboard, no badge wall.
 8. Deliver editable vector source plus rendered PNG, light and dark versions, favicon size, and clear-space rule.
 9. Show options before integrating. The owner picks, then README, site and social assets use the same files.
 

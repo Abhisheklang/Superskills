@@ -5,8 +5,6 @@ description: Debug from logs and evidence: reproduce, narrow, instrument, verify
 
 # Debugging By Logs
 
-Debug from logs and evidence: reproduce, narrow, instrument, verify, remove noise.
-
 ## Workflow
 
 1. Read server, browser and build logs before guessing.
@@ -17,8 +15,8 @@ Debug from logs and evidence: reproduce, narrow, instrument, verify, remove nois
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report debugging by logs changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping debugging by logs checks.

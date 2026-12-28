@@ -5,8 +5,6 @@ description: Build charts with labelled axes, safe colours, readable legends and
 
 # Charts And Data Viz
 
-Build charts with labelled axes, safe colours, readable legends and no misleading scales.
-
 ## Workflow
 
 1. Start axes at zero for bars; label units and time range.
@@ -19,8 +17,8 @@ Build charts with labelled axes, safe colours, readable legends and no misleadin
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report charts and data viz changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping charts and data viz checks.

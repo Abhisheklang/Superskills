@@ -5,11 +5,9 @@ description: Test a running application deeply: every option, flow, transition, 
 
 # Deep App Test
 
-Test a running application deeply: every option, flow, transition, log, screenshot size and error screen.
-
 ## Workflow
 
-1. Run the real app and click every option and sub-option, full scroll included.
+1. Run the app and click every option and sub-option, full scroll included.
 2. Check server and browser console logs per screen, not only at the end.
 3. Inspect screenshots at phone, tablet, desktop and intermediate sizes.
 4. Record login and transitions; inspect frames, not only settled screens.
@@ -17,8 +15,8 @@ Test a running application deeply: every option, flow, transition, log, screensh
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report deep app test changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping deep app test checks.

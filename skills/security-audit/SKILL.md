@@ -5,8 +5,6 @@ description: Audit auth, input, storage, secrets and permissions; prove findings
 
 # Security Audit
 
-Audit auth, input, storage, secrets and permissions; prove findings privately and fix at source.
-
 ## Workflow
 
 1. Map trust boundaries: user, admin, API keys, files and webhooks.
@@ -17,8 +15,8 @@ Audit auth, input, storage, secrets and permissions; prove findings privately an
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report security audit changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping security audit checks.

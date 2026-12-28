@@ -5,8 +5,6 @@ description: Build realtime features with reconnect, ordering, backpressure and 
 
 # Realtime Websockets
 
-Build realtime features with reconnect, ordering, backpressure and clear presence state.
-
 ## Workflow
 
 1. Authenticate the socket; authorise every room and message.
@@ -17,8 +15,8 @@ Build realtime features with reconnect, ordering, backpressure and clear presenc
 
 ## Output
 
-Report the result, checks run and remaining limits.
+Report realtime websockets changes, checks run and remaining limits.
 
 ## Avoid
 
-- Skipping the checks above.
+- Skipping realtime websockets checks.
