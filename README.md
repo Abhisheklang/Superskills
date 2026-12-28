@@ -31,6 +31,8 @@ git clone https://github.com/Abhisheklang/Superskills.git
 cp -r Superskills/skills/deep-app-test ~/.your-agent/skills/
 ```
 
+Works with AI tools that read skill folders or instructions, including Claude, Claude Code, Codex, ChatGPT, DeepSeek, Cursor, Devin, Copilot and other agent tools.
+
 Or read a skill as a checklist before shipping. Each skill is one folder with a `SKILL.md`: name, description, workflow, output rules and things to avoid.
 
 ## Categories
@@ -102,7 +104,7 @@ Checks every skill folder has frontmatter name matching the folder, a descriptio
 
 ## Contributing
 
-New skills must be original, tested on a real task, and include numbers and pass criteria. Run the validator before opening a pull request. Distribution tricks, deep ML topics and brand advertising do not belong here.
+New skills must be original, tested on a real task, and include numbers and pass criteria. Run the validator before opening a pull request. Distribution tricks and deep ML topics do not belong here.
 
 ## Licence
 
