@@ -1,8 +1,49 @@
-# superskills
+<p align="center"><img src="assets/logo.png" width="120" alt="superskills logo"></p>
 
-Version 1.0.0. 33 agent skills for building, testing and shipping real products. UI, colour, copy, deep testing, backend, MCP, scraping, search, docs and release checks. No ads, no copied skills, no placeholder advice.
+<h1 align="center">superskills</h1>
 
-Each skill is one folder with a `SKILL.md`: name, description, workflow, output rules and things to avoid. Copy a folder into your agent skills directory, or read it as a checklist.
+<p align="center">33 agent skills for building, testing and shipping real products.<br>UI, colour, motion, copy, deep testing, backend, MCP, scraping, search, docs and release checks.</p>
+
+<p align="center">
+  <a href="https://github.com/Abhisheklang/Superskills/actions/workflows/validate.yml"><img src="https://github.com/Abhisheklang/Superskills/actions/workflows/validate.yml/badge.svg" alt="validate"></a>
+  <img src="https://img.shields.io/badge/skills-33-black" alt="33 skills">
+  <img src="https://img.shields.io/badge/licence-MIT-black" alt="MIT licence">
+</p>
+
+No ads. No copied skills. No placeholder advice. Every skill was tested on a real machine before release: a live web page at five sizes, planted bugs proven and fixed, auth and API checks, websocket clients, an MCP tool call, scraping and search fixtures, and rendered PDF and presentation files.
+
+## Why
+
+Most skill collections are marketing for one product, or generic advice a weaker agent can claim done without proof. superskills is the opposite:
+
+- **Proof first.** Inspected screenshots, logs and tests over opinions.
+- **Numbers, not vibes.** Contrast ratios, durations, sizes and pass criteria are written in.
+- **Fix at source.** Then retest the whole scope, not only the changed line.
+- **Front screen for the main job.** Log out, theme and language live deep in Settings.
+- **Plain copy.** No hype words, no invented numbers, no fake success.
+
+## Use
+
+Copy any skill folder into your agent skills directory:
+
+```bash
+git clone https://github.com/Abhisheklang/Superskills.git
+cp -r Superskills/skills/deep-app-test ~/.your-agent/skills/
+```
+
+Or read a skill as a checklist before shipping. Each skill is one folder with a `SKILL.md`: name, description, workflow, output rules and things to avoid.
+
+## Categories
+
+| Area | Skills |
+|---|---|
+| Design | beautiful-ui, colour-palettes, ui-reference-study, custom-pickers, information-architecture |
+| Motion | motion-and-animation, scroll-effects, micro-interactions |
+| Quality | deep-repo-test, deep-app-test, responsive-proof, accessibility-check, performance-budget, bug-proof-and-fix, debugging-by-logs, fresh-download-test |
+| Product states | forms-and-validation, empty-error-loading-states, charts-and-data-viz, unslop-copy |
+| Backend | security-audit, auth-and-sessions, api-design-check, database-migrations, realtime-websockets |
+| AI tools | mcp-builder, web-scraping-extraction, file-parsing-to-markdown, search-and-indexing |
+| Ship | docs-and-pdf, presentations, readme-media, release-ship-checks |
 
 ## Skills
 
@@ -57,6 +98,10 @@ python3 scripts/validate.py
 ```
 
 Checks every skill folder has frontmatter name matching the folder, a description, workflow, output and avoid sections.
+
+## Contributing
+
+New skills must be original, tested on a real task, and include numbers and pass criteria. Run the validator before opening a pull request. Distribution tricks, deep ML topics and brand advertising do not belong here.
 
 ## Licence
 
