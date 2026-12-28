@@ -1,0 +1,53 @@
+{
+  "name": "superskills",
+  "owner": {
+    "name": "Abhishek Kumar"
+  },
+  "metadata": {
+    "description": "34 agent skills for building, testing and shipping real products."
+  },
+  "plugins": [
+    {
+      "name": "superskills",
+      "source": "./",
+      "description": "UI, colour, motion, copy, deep testing, backend, MCP, scraping, search, docs and release checks.",
+      "strict": false,
+      "skills": [
+        "./skills/accessibility-check",
+        "./skills/api-design-check",
+        "./skills/auth-and-sessions",
+        "./skills/beautiful-ui",
+        "./skills/bug-proof-and-fix",
+        "./skills/charts-and-data-viz",
+        "./skills/colour-palettes",
+        "./skills/custom-pickers",
+        "./skills/database-migrations",
+        "./skills/debugging-by-logs",
+        "./skills/deep-app-test",
+        "./skills/deep-repo-test",
+        "./skills/docs-and-pdf",
+        "./skills/empty-error-loading-states",
+        "./skills/file-parsing-to-markdown",
+        "./skills/forms-and-validation",
+        "./skills/fresh-download-test",
+        "./skills/information-architecture",
+        "./skills/logo-and-banner-design",
+        "./skills/mcp-builder",
+        "./skills/micro-interactions",
+        "./skills/motion-and-animation",
+        "./skills/performance-budget",
+        "./skills/presentations",
+        "./skills/readme-media",
+        "./skills/realtime-websockets",
+        "./skills/release-ship-checks",
+        "./skills/responsive-proof",
+        "./skills/scroll-effects",
+        "./skills/search-and-indexing",
+        "./skills/security-audit",
+        "./skills/ui-reference-study",
+        "./skills/unslop-copy",
+        "./skills/web-scraping-extraction"
+      ]
+    }
+  ]
+}
