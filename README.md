@@ -10,18 +10,6 @@
   <img src="https://img.shields.io/badge/licence-MIT-black" alt="MIT licence">
 </p>
 
-No ads. No copied skills. No placeholder advice. Every skill was tested on a real machine before release: a live web page at five sizes, planted bugs proven and fixed, auth and API checks, websocket clients, an MCP tool call, scraping and search fixtures, and rendered PDF and presentation files.
-
-## Why
-
-Most skill collections are marketing for one product, or generic advice a weaker agent can claim done without proof. superskills is the opposite:
-
-- **Proof first.** Inspected screenshots, logs and tests over opinions.
-- **Numbers, not vibes.** Contrast ratios, durations, sizes and pass criteria are written in.
-- **Fix at source.** Then retest the whole scope, not only the changed line.
-- **Front screen for the main job.** Log out, theme and language live deep in Settings.
-- **Plain copy.** No hype words, no invented numbers, no fake success.
-
 ## Use
 
 Copy any skill folder into your agent skills directory:
