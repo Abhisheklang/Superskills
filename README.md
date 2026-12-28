@@ -74,14 +74,6 @@ Or read a skill as a checklist before shipping. Each skill is one folder with a 
 | [information-architecture](skills/information-architecture/SKILL.md) | Place navigation, account, settings, theme and language controls by frequency and risk, keeping front screens for the main job only. |
 | [fresh-download-test](skills/fresh-download-test/SKILL.md) | Download the public artefact fresh, use it like a real developer and report every error found. |
 
-## Rules every skill follows
-
-- Prove before claiming. Inspected screenshots, logs and tests over opinions.
-- Fix at source, then retest the whole scope.
-- Plain copy. No hype, no invented numbers, no fake success.
-- Responsive at any size, custom pickers, honest empty, error and loading states.
-- Critical security detail stays private. Public wording stays generic.
-
 ## Validate
 
 ```bash
@@ -92,7 +84,7 @@ Checks every skill folder has frontmatter name matching the folder, a descriptio
 
 ## Contributing
 
-New skills must be original, tested on a real task, and include numbers and pass criteria. Run the validator before opening a pull request. Distribution tricks and deep ML topics do not belong here.
+Run the validator before opening a pull request.
 
 ## Licence
 
