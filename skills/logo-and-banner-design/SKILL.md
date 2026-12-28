@@ -25,7 +25,7 @@ State the idea in one line, show light and dark at small and large sizes, name f
 
 ## Avoid
 
-- Gradient rounded square with a white letter. That is template slop.
+- Gradient rounded square with a white letter. Use a distinct mark instead.
 - Copying a studied brand shape, colour or mascot.
 - Logo with tagline, feature list or screenshot baked in.
 - Banner text that sells instead of stating what the product does.

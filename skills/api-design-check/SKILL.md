@@ -1,11 +1,11 @@
 ---
 name: api-design-check
-description: Design APIs with clear resources, errors, pagination, versioning and honest status codes.
+description: Design APIs with clear resources, errors, pagination, versioning and clear status codes.
 ---
 
 # Api Design Check
 
-Design APIs with clear resources, errors, pagination, versioning and honest status codes.
+Design APIs with clear resources, errors, pagination, versioning and clear status codes.
 
 ## Workflow
 
@@ -17,10 +17,8 @@ Design APIs with clear resources, errors, pagination, versioning and honest stat
 
 ## Output
 
-State what was checked, what was proven, what was fixed and what remains unproven. Label live or test, desktop or phone, and exact versions where they matter.
+Report the result, checks run and remaining limits.
 
 ## Avoid
 
-- Claiming done without inspected proof.
-- Fake data, placeholder UI or invented numbers.
-- Copying another product, skill or brand asset.
+- Skipping the checks above.

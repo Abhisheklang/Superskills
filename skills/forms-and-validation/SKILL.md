@@ -1,11 +1,11 @@
 ---
 name: forms-and-validation
-description: Design forms with honest validation, field states, inline help and submit behaviour that never fakes success.
+description: Design forms with clear validation, field states, inline help and submit behaviour that shows success only after the server confirms.
 ---
 
 # Forms And Validation
 
-Design forms with honest validation, field states, inline help and submit behaviour that never fakes success.
+Design forms with clear validation, field states, inline help and submit behaviour that shows success only after the server confirms.
 
 ## Workflow
 
@@ -19,10 +19,8 @@ Design forms with honest validation, field states, inline help and submit behavi
 
 ## Output
 
-State what was checked, what was proven, what was fixed and what remains unproven. Label live or test, desktop or phone, and exact versions where they matter.
+Report the result, checks run and remaining limits.
 
 ## Avoid
 
-- Claiming done without inspected proof.
-- Fake data, placeholder UI or invented numbers.
-- Copying another product, skill or brand asset.
+- Skipping the checks above.

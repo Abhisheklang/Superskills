@@ -1,11 +1,11 @@
 ---
 name: unslop-copy
-description: Rewrite AI-sounding copy into plain human text: no hype, no filler, no sales adjectives, exact claims only.
+description: Rewrite copy into plain text with exact claims.
 ---
 
 # Unslop Copy
 
-Rewrite AI-sounding copy into plain human text: no hype, no filler, no sales adjectives, exact claims only.
+Rewrite copy into plain text with exact claims.
 
 ## Workflow
 
@@ -19,10 +19,8 @@ Rewrite AI-sounding copy into plain human text: no hype, no filler, no sales adj
 
 ## Output
 
-State what was checked, what was proven, what was fixed and what remains unproven. Label live or test, desktop or phone, and exact versions where they matter.
+Report the result, checks run and remaining limits.
 
 ## Avoid
 
-- Claiming done without inspected proof.
-- Fake data, placeholder UI or invented numbers.
-- Copying another product, skill or brand asset.
+- Skipping the checks above.

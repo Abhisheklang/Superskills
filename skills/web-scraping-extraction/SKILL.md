@@ -11,17 +11,15 @@ Extract clean content from web pages with politeness, robots respect and structu
 
 1. Fetch plain first; render JavaScript only when content is thin.
 2. Remove navigation, banners and boilerplate; keep title, links and main text.
-3. Respect robots, rate limits and site terms; identify honestly.
+3. Respect robots, rate limits and site terms; identify the client.
 4. Return structured fields against a schema when asked.
 5. Match skipped boilerplate tags by name and depth; a skip counter that never closes eats the page.
 6. Report fetch engine, warnings and token or size receipt.
 
 ## Output
 
-State what was checked, what was proven, what was fixed and what remains unproven. Label live or test, desktop or phone, and exact versions where they matter.
+Report the result, checks run and remaining limits.
 
 ## Avoid
 
-- Claiming done without inspected proof.
-- Fake data, placeholder UI or invented numbers.
-- Copying another product, skill or brand asset.
+- Skipping the checks above.

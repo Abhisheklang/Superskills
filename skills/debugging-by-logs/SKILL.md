@@ -17,10 +17,8 @@ Debug from logs and evidence: reproduce, narrow, instrument, verify, remove nois
 
 ## Output
 
-State what was checked, what was proven, what was fixed and what remains unproven. Label live or test, desktop or phone, and exact versions where they matter.
+Report the result, checks run and remaining limits.
 
 ## Avoid
 
-- Claiming done without inspected proof.
-- Fake data, placeholder UI or invented numbers.
-- Copying another product, skill or brand asset.
+- Skipping the checks above.
