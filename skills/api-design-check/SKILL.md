@@ -3,7 +3,7 @@ name: api-design-check
 description: Design APIs with clear resources, errors, pagination, versioning and clear status codes.
 ---
 
-# Api Design Check
+# API Design Check
 
 ## Workflow
 

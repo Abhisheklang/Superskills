@@ -3,7 +3,7 @@ name: readme-media
 description: Capture README screenshots and one recording from the running app, inspected and current.
 ---
 
-# Readme Media
+# README Media
 
 ## Workflow
 

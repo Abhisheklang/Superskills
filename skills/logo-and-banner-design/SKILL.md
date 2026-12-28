@@ -3,7 +3,7 @@ name: logo-and-banner-design
 description: Design original logos, banners and brand assets from studied principles, with monochrome marks that stay readable at 16px.
 ---
 
-# Logo And Banner Design
+# Logo and Banner Design
 
 A logo is a mark people recognise at 16px, not an illustration shrunk down.
 

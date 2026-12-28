@@ -3,7 +3,7 @@ name: beautiful-ui
 description: Design interfaces with hierarchy, spacing, typography and states.
 ---
 
-# Beautiful Ui
+# Beautiful UI
 
 ## Workflow
 

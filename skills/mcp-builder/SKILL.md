@@ -3,7 +3,7 @@ name: mcp-builder
 description: Build MCP servers with tools, schemas, error handling and local transport.
 ---
 
-# Mcp Builder
+# MCP Builder
 
 ## Workflow
 

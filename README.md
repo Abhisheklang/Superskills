@@ -10,7 +10,7 @@
   <img src="https://img.shields.io/badge/licence-MIT-black" alt="MIT licence">
 </p>
 
-## Use
+## Installation
 
 Copy any skill folder into your agent skills directory:
 
@@ -24,7 +24,7 @@ Works with AI tools that read skill folders or instructions, including Claude, C
 
 ## Skills
 
-| Skill | What it does |
+| Skill | Description |
 |---|---|
 | [beautiful-ui](skills/beautiful-ui/SKILL.md) | Design interfaces with hierarchy, spacing, typography and states. |
 | [colour-palettes](skills/colour-palettes/SKILL.md) | Build colour palettes with contrast ratios, light and dark pairs, accent systems and colour-blind safe checks. |
@@ -61,7 +61,7 @@ Works with AI tools that read skill folders or instructions, including Claude, C
 | [information-architecture](skills/information-architecture/SKILL.md) | Place navigation, account, settings, theme and language controls by frequency and risk, keeping front screens for the main job only. |
 | [fresh-download-test](skills/fresh-download-test/SKILL.md) | Download the public artefact fresh, use it as a new user and report every error found. |
 
-## Validate
+## Validation
 
 ```bash
 python3 scripts/validate.py

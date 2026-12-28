@@ -3,7 +3,7 @@ name: bug-proof-and-fix
 description: Prove a bug first, fix it at source, add a regression test and retest neighbouring paths.
 ---
 
-# Bug Proof And Fix
+# Bug Proof and Fix
 
 ## Workflow
 

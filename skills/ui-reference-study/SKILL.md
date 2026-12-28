@@ -3,7 +3,7 @@ name: ui-reference-study
 description: Study products and design references, choose the strongest direction, then adapt it originally.
 ---
 
-# Ui Reference Study
+# UI Reference Study
 
 ## Workflow
 

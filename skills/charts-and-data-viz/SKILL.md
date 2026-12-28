@@ -3,7 +3,7 @@ name: charts-and-data-viz
 description: Build charts with labelled axes, safe colours, readable legends and no misleading scales.
 ---
 
-# Charts And Data Viz
+# Charts and Data Visualization
 
 ## Workflow
 

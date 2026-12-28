@@ -3,7 +3,7 @@ name: micro-interactions
 description: Click, hover, toggle, tab, modal, toast and form micro-interactions with exact timing and keyboard equivalents.
 ---
 
-# Micro Interactions
+# Micro-interactions
 
 Small feedback that confirms the system heard the user.
 

@@ -3,7 +3,7 @@ name: auth-and-sessions
 description: Design login, sessions, tokens, password reset and permissions without account-takeover holes.
 ---
 
-# Auth And Sessions
+# Auth and Sessions
 
 ## Workflow
 

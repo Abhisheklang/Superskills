@@ -3,7 +3,7 @@ name: motion-and-animation
 description: Choose animation by purpose: feedback, continuity, hierarchy or delight, with duration, easing, performance and reduced-motion rules.
 ---
 
-# Motion And Animation
+# Motion and Animation
 
 Every animation serves feedback, continuity, hierarchy or delight. If none, cut it.
 

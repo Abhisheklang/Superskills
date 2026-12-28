@@ -3,7 +3,7 @@ name: realtime-websockets
 description: Build realtime features with reconnect, ordering, backpressure and clear presence state.
 ---
 
-# Realtime Websockets
+# Realtime WebSockets
 
 ## Workflow
 

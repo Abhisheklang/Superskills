@@ -3,7 +3,7 @@ name: docs-and-pdf
 description: Create and edit documents and PDFs with correct structure, metadata, links and inspected pages.
 ---
 
-# Docs And Pdf
+# Docs and PDF
 
 ## Workflow
 

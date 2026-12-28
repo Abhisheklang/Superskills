@@ -3,7 +3,7 @@ name: forms-and-validation
 description: Design forms with clear validation, field states, inline help and submit behaviour that shows success only after the server confirms.
 ---
 
-# Forms And Validation
+# Forms and Validation
 
 ## Workflow
 

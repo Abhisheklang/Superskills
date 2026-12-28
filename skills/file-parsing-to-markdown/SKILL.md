@@ -3,7 +3,7 @@ name: file-parsing-to-markdown
 description: Parse PDF, DOCX, XLSX, CSV, XML, JSON and HTML files into clean markdown with stated limits.
 ---
 
-# File Parsing To Markdown
+# File Parsing to Markdown
 
 ## Workflow
 

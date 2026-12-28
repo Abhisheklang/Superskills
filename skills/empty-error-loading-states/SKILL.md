@@ -3,7 +3,7 @@ name: empty-error-loading-states
 description: Design empty, error and loading states that tell the truth and give the next action.
 ---
 
-# Empty Error Loading States
+# Empty, Error and Loading States
 
 ## Workflow
 
