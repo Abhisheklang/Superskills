@@ -1,6 +1,6 @@
 # superskills
 
-Version 1.0.0. 30 agent skills for building, testing and shipping real products. UI, colour, copy, deep testing, backend, MCP, scraping, search, docs and release checks. No ads, no copied skills, no placeholder advice.
+Version 1.0.0. 33 agent skills for building, testing and shipping real products. UI, colour, copy, deep testing, backend, MCP, scraping, search, docs and release checks. No ads, no copied skills, no placeholder advice.
 
 Each skill is one folder with a `SKILL.md`: name, description, workflow, output rules and things to avoid. Copy a folder into your agent skills directory, or read it as a checklist.
 
@@ -36,6 +36,9 @@ Each skill is one folder with a `SKILL.md`: name, description, workflow, output 
 | [presentations](skills/presentations/SKILL.md) | Build slide decks with one idea per slide, readable type, honest charts and inspected renders. |
 | [readme-media](skills/readme-media/SKILL.md) | Capture README screenshots and one recording from the real running app, inspected and current. |
 | [release-ship-checks](skills/release-ship-checks/SKILL.md) | Ship releases with version, changelog, tests, CI, artefacts and rollback notes verified. |
+| [motion-and-animation](skills/motion-and-animation/SKILL.md) | Choose animation by purpose: feedback, continuity, hierarchy or delight, with duration, easing, performance and reduced-motion rules. |
+| [scroll-effects](skills/scroll-effects/SKILL.md) | Scroll reveal, parallax, sticky headers, progress and number counters, used where they earn it and never on body copy. |
+| [micro-interactions](skills/micro-interactions/SKILL.md) | Click, hover, toggle, tab, modal, toast and form micro-interactions with exact timing and keyboard equivalents. |
 | [information-architecture](skills/information-architecture/SKILL.md) | Place navigation, account, settings, theme and language controls by frequency and risk, keeping front screens for the main job only. |
 | [fresh-download-test](skills/fresh-download-test/SKILL.md) | Download the public artefact fresh, use it like a real developer and report every error found. |
 
