@@ -4,13 +4,13 @@
     "name": "Abhishek Kumar"
   },
   "metadata": {
-    "description": "34 agent skills for building, testing and shipping real products."
+    "description": "Reusable instruction folders that teach coding agents how to build, test and ship products well."
   },
   "plugins": [
     {
       "name": "superskills",
       "source": "./",
-      "description": "UI, colour, motion, copy, deep testing, backend, MCP, scraping, search, docs and release checks.",
+      "description": "Copy a skill folder into your agent skills directory.",
       "strict": false,
       "skills": [
         "./skills/accessibility-check",
