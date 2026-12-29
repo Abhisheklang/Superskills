@@ -6,7 +6,6 @@
 
 <p align="center">
   <a href="https://github.com/Abhisheklang/Superskills/actions/workflows/validate.yml"><img src="https://github.com/Abhisheklang/Superskills/actions/workflows/validate.yml/badge.svg" alt="validate"></a>
-  <img src="https://img.shields.io/badge/skills-34-black" alt="34 skills">
   <img src="https://img.shields.io/badge/licence-MIT-black" alt="MIT licence">
 </p>
 
@@ -18,9 +17,6 @@ Copy any skill folder into your agent skills directory:
 git clone https://github.com/Abhisheklang/Superskills.git
 cp -r Superskills/skills/deep-app-test ~/.your-agent/skills/
 ```
-
-Works with AI tools that read skill folders or instructions, including Claude, Claude Code, Codex, ChatGPT, DeepSeek, Cursor, Devin, Copilot and other agent tools.
-
 
 ## Skills
 
