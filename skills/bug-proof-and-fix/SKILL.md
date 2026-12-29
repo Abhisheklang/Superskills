@@ -15,8 +15,9 @@ description: Prove a bug first, fix it at source, add a regression test and rete
 
 ## Output
 
-Report bug proof and fix changes, checks run and remaining limits.
+Show the failing proof before the fix, the root cause, the regression test added and the retest result.
 
 ## Avoid
 
-- Skipping bug proof and fix checks.
+- Fixing the symptom in the caller instead of the source.
+- Closing without a test that fails on the old code.

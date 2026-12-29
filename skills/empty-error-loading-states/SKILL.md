@@ -17,8 +17,9 @@ description: Design empty, error and loading states that tell the truth and give
 
 ## Output
 
-Report empty error loading states changes, checks run and remaining limits.
+Show all three states for each surface, the exact copy, and the next action each one offers.
 
 ## Avoid
 
-- Skipping empty error loading states checks.
+- Spinners with no timeout or failure state.
+- Error copy that blames the user or hides what happened.

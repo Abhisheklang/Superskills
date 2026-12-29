@@ -19,8 +19,9 @@ description: Design interfaces with hierarchy, spacing, typography and states.
 
 ## Output
 
-Report beautiful ui changes, checks run and remaining limits.
+Show the screens at phone and desktop sizes, name the type and spacing scale, and list every state designed.
 
 ## Avoid
 
-- Skipping beautiful ui checks.
+- Template layouts with swapped colours.
+- Hover-only actions with no touch or keyboard path.

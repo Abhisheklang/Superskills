@@ -17,8 +17,9 @@ description: Build colour palettes with contrast ratios, light and dark pairs, a
 
 ## Output
 
-Report colour palettes changes, checks run and remaining limits.
+Give each colour with its role, light and dark values, contrast ratios and colour-blind simulation result.
 
 ## Avoid
 
-- Skipping colour palettes checks.
+- Accent colours that fail contrast on their background.
+- Palettes with no defined role per colour.

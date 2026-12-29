@@ -15,8 +15,9 @@ description: Ship releases with version, changelog, tests, CI, artefacts and rol
 
 ## Output
 
-Report release ship checks changes, checks run and remaining limits.
+State version, changelog entry, CI result, artefacts published and the rollback step.
 
 ## Avoid
 
-- Skipping release ship checks checks.
+- Tagging before CI finishes.
+- Release notes that promise unshipped features.

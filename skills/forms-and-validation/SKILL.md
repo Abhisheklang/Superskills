@@ -17,8 +17,9 @@ description: Design forms with clear validation, field states, inline help and s
 
 ## Output
 
-Report forms and validation changes, checks run and remaining limits.
+Show each field state, validation message and the submit flow, including server failure.
 
 ## Avoid
 
-- Skipping forms and validation checks.
+- Success shown before the server confirms.
+- Validation that clears what the user typed.

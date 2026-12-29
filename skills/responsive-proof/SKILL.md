@@ -15,8 +15,9 @@ description: Prove layouts are fluid at any size with inspected screenshots and 
 
 ## Output
 
-Report responsive proof changes, checks run and remaining limits.
+Show inspected screenshots at phone, tablet, desktop and in-between widths, with overflow checks.
 
 ## Avoid
 
-- Skipping responsive proof checks.
+- Fixed pixel widths that break between breakpoints.
+- Horizontal scrolling hidden instead of fixed.

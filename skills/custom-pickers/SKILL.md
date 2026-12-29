@@ -17,8 +17,9 @@ description: Build custom dropdowns, date, time and suggestion pickers in the ap
 
 ## Output
 
-Report custom pickers changes, checks run and remaining limits.
+Show the picker closed, open, keyboard-navigated and on a narrow screen, in the app design system.
 
 ## Avoid
 
-- Skipping custom pickers checks.
+- Native select or date popups anywhere in the form.
+- Pickers that trap focus or hide the selected value.

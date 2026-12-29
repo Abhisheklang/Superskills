@@ -16,8 +16,9 @@ description: Build search with crawling, inverted index, ranking, snippets and n
 
 ## Output
 
-Report search and indexing changes, checks run and remaining limits.
+Show index size, query examples with ranked results, and behaviour on non-Latin text.
 
 ## Avoid
 
-- Skipping search and indexing checks.
+- Substring matching sold as relevance ranking.
+- Indexes that never drop deleted documents.

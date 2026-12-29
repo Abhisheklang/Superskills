@@ -17,8 +17,9 @@ description: Build charts with labelled axes, safe colours, readable legends and
 
 ## Output
 
-Report charts and data viz changes, checks run and remaining limits.
+Show each chart with its data source, axis labels, scale choice and the values a reader should take away.
 
 ## Avoid
 
-- Skipping charts and data viz checks.
+- Truncated axes that exaggerate small changes.
+- Legends that force colour matching across the page.

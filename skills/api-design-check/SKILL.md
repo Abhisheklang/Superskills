@@ -15,8 +15,9 @@ description: Design APIs with clear resources, errors, pagination, versioning an
 
 ## Output
 
-Report api design check changes, checks run and remaining limits.
+Show the resource map, status codes, error shape and pagination contract, with example requests and responses.
 
 ## Avoid
 
-- Skipping api design check checks.
+- 200 responses carrying error bodies.
+- Breaking field changes without a version bump.

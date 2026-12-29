@@ -16,8 +16,9 @@ description: Extract clean content from web pages with politeness, robots respec
 
 ## Output
 
-Report web scraping extraction changes, checks run and remaining limits.
+Show the extracted output against the source page, request rate used and robots rules followed.
 
 ## Avoid
 
-- Skipping web scraping extraction checks.
+- Hammering a site with parallel requests.
+- Returning navigation and ads as content.

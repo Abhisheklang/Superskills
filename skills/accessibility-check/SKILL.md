@@ -17,8 +17,9 @@ description: Check keyboard, focus, labels, contrast, motion and screen-reader b
 
 ## Output
 
-Report accessibility check changes, checks run and remaining limits.
+List each barrier found, the fix applied, and the keyboard, focus and screen-reader checks that passed.
 
 ## Avoid
 
-- Skipping accessibility check checks.
+- Colour alone carrying meaning.
+- Focus outlines removed for looks.

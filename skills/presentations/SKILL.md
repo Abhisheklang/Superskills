@@ -17,8 +17,9 @@ description: Build slide decks with one idea per slide, readable type, clear cha
 
 ## Output
 
-Report presentations changes, checks run and remaining limits.
+Deliver the deck with slide count, rendered thumbnails inspected, and speaker notes where needed.
 
 ## Avoid
 
-- Skipping presentations checks.
+- Walls of text read aloud from the slide.
+- Charts pasted as images too small to read.

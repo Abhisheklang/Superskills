@@ -15,8 +15,9 @@ description: Build realtime features with reconnect, ordering, backpressure and 
 
 ## Output
 
-Report realtime websockets changes, checks run and remaining limits.
+Show connect, reconnect, ordering and presence behaviour under dropped and delayed messages.
 
 ## Avoid
 
-- Skipping realtime websockets checks.
+- Assuming messages arrive once and in order.
+- Reconnect loops with no backoff.

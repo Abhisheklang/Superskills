@@ -15,8 +15,9 @@ description: Audit auth, input, storage, secrets and permissions; prove findings
 
 ## Output
 
-Report security audit changes, checks run and remaining limits.
+Report proven findings privately with severity, evidence and fix, keeping critical detail out of public surfaces.
 
 ## Avoid
 
-- Skipping security audit checks.
+- Publishing exploit detail in the repo or release notes.
+- Reporting scanner output without proving it.

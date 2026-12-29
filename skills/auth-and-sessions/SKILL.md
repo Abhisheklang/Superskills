@@ -16,8 +16,9 @@ description: Design login, sessions, tokens, password reset and permissions with
 
 ## Output
 
-Report auth and sessions changes, checks run and remaining limits.
+State the session lifetime, token storage, reset flow and permission checks, with the account-takeover paths tested.
 
 ## Avoid
 
-- Skipping auth and sessions checks.
+- Tokens in local storage for session auth.
+- Reset links that never expire or can be reused.

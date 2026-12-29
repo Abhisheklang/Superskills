@@ -17,8 +17,9 @@ description: Create and edit documents and PDFs with correct structure, metadata
 
 ## Output
 
-Report docs and pdf changes, checks run and remaining limits.
+Deliver the document with page count, metadata checked, and every page rendered and inspected.
 
 ## Avoid
 
-- Skipping docs and pdf checks.
+- Shipping a PDF nobody opened after export.
+- Tables that split across pages without repeating headers.

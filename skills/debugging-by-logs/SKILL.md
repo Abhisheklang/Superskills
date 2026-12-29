@@ -15,8 +15,9 @@ description: Debug from logs and evidence: reproduce, narrow, instrument, verify
 
 ## Output
 
-Report debugging by logs changes, checks run and remaining limits.
+State the reproduction, the log evidence that narrowed the cause, the fix and the clean run after it.
 
 ## Avoid
 
-- Skipping debugging by logs checks.
+- Guessing fixes without a reproduction.
+- Leaving debug logging in the shipped code.

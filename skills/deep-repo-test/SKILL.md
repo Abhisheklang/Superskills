@@ -15,8 +15,9 @@ description: Audit a repository line by line, prove issues with tests or logs, f
 
 ## Output
 
-Report deep repo test changes, checks run and remaining limits.
+Report proven issues with file and line, the test or log that proves each, fixes applied and the full retest result.
 
 ## Avoid
 
-- Skipping deep repo test checks.
+- Listing suspicions as confirmed bugs.
+- Fixing one instance and skipping its siblings.

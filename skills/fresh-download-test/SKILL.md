@@ -15,8 +15,9 @@ description: Download the public artefact fresh, use it as a new user and report
 
 ## Output
 
-Report fresh download test changes, checks run and remaining limits.
+Report the exact public link used, version downloaded, steps taken as a new user and every error seen.
 
 ## Avoid
 
-- Skipping fresh download test checks.
+- Testing a local build instead of the public artefact.
+- Skipping first-run setup because it is familiar.

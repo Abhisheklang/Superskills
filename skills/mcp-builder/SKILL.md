@@ -15,8 +15,9 @@ description: Build MCP servers with tools, schemas, error handling and local tra
 
 ## Output
 
-Report mcp builder changes, checks run and remaining limits.
+List each tool with its schema, an example call and result, and the error returned for bad input.
 
 ## Avoid
 
-- Skipping mcp builder checks.
+- Tools that accept anything and fail silently.
+- Write tools with no confirmation or audit trail.

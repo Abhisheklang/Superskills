@@ -17,8 +17,9 @@ description: Capture README screenshots and one recording from the running app, 
 
 ## Output
 
-Report readme media changes, checks run and remaining limits.
+List each capture, the screen it shows, its size, and confirm it matches the current build.
 
 ## Avoid
 
-- Skipping readme media checks.
+- Stale screenshots after a UI change.
+- Full evidence sets committed to the repo.

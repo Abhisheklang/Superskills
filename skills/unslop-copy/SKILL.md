@@ -17,8 +17,9 @@ description: Rewrite copy by removing filler and keeping exact claims, numbers a
 
 ## Output
 
-Report unslop copy changes, checks run and remaining limits.
+Show before and after, with every claim, number and limit preserved or flagged.
 
 ## Avoid
 
-- Skipping unslop copy checks.
+- Adding praise or claims the source never made.
+- Marketing adjectives replacing facts.

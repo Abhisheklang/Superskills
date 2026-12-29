@@ -17,8 +17,9 @@ description: Study products and design references, choose the strongest directio
 
 ## Output
 
-Report ui reference study changes, checks run and remaining limits.
+Name the references studied, what each does well, the direction chosen and what was changed to make it original.
 
 ## Avoid
 
-- Skipping ui reference study checks.
+- Copying a reference layout, colour or mascot.
+- Designing from taste with no reference at all.

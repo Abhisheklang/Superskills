@@ -15,8 +15,9 @@ description: Plan database migrations that are reversible, checked against produ
 
 ## Output
 
-Report database migrations changes, checks run and remaining limits.
+Show the forward and reverse migration, row counts before and after, and the check on production-shaped data.
 
 ## Avoid
 
-- Skipping database migrations checks.
+- Destructive column drops in the same release as the code change.
+- Migrations tested only on an empty database.

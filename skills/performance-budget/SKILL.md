@@ -15,8 +15,9 @@ description: Set and prove performance budgets for load, interaction, bundle siz
 
 ## Output
 
-Report performance budget changes, checks run and remaining limits.
+Give the budget per metric, measured values before and after, and the device and network used.
 
 ## Avoid
 
-- Skipping performance budget checks.
+- Lab scores reported as real-user performance.
+- Budgets with no failing check when they are exceeded.

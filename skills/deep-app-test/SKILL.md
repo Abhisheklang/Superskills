@@ -15,8 +15,9 @@ description: Test a running application deeply: every option, flow, transition, 
 
 ## Output
 
-Report deep app test changes, checks run and remaining limits.
+Report every flow, option and size tested with inspected screenshots, console and server log findings, and defects by severity.
 
 ## Avoid
 
-- Skipping deep app test checks.
+- Testing only the happy path on desktop.
+- Calling a screen done without reading its logs.

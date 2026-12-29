@@ -15,8 +15,9 @@ description: Parse PDF, DOCX, XLSX, CSV, XML, JSON and HTML files into clean mar
 
 ## Output
 
-Report file parsing to markdown changes, checks run and remaining limits.
+Show input and output side by side for each format, with tables, images and limits stated.
 
 ## Avoid
 
-- Skipping file parsing to markdown checks.
+- Silent truncation of long documents.
+- Dropping tables or footnotes without saying so.
