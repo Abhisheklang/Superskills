@@ -72,3 +72,7 @@ Run the validator before opening a pull request.
 ## Licence
 
 MIT
+
+## Contact
+
+AbhishekAI0202@gmail.com
