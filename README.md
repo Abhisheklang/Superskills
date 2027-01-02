@@ -7,6 +7,7 @@
 <p align="center">
   <a href="https://github.com/Abhisheklang/Superskills/actions/workflows/validate.yml"><img src="https://github.com/Abhisheklang/Superskills/actions/workflows/validate.yml/badge.svg" alt="validate"></a>
   <img src="https://img.shields.io/badge/licence-MIT-black" alt="MIT licence">
+  <a href="https://github.com/Sagargupta16/awesome-skills"><img src="https://sagargupta.online/awesome-skills/badge.svg" alt="Listed in Awesome Agent Skills"></a>
 </p>
 
 ## Installation
